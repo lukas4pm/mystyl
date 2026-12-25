@@ -1,0 +1,5 @@
+{
+  "required": true, "package": "de.mystyles.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["HandMixin", "PopMixin", "FireMixin", "ZoomMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
